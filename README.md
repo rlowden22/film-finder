@@ -1,4 +1,4 @@
-# Final Project for CS 5004 - MOVIE APP (update name)
+# Object Oriented Progamming - Film Finder
 
 ## Group Members
 * Rowan Lowden github: rlowden22
